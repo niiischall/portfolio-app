@@ -1,4 +1,4 @@
-export const SITE_URL = import.meta.env.VITE_SITE_URL ?? 'https://www.nischalnikit.xyz';
+export const SITE_URL = import.meta.env.VITE_SITE_URL ?? 'https://nischal.tech';
 
 export const PERSON_NAME = 'Nischal Nikit';
 

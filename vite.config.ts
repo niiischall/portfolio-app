@@ -7,7 +7,7 @@ import { combinedQuery } from './src/lib/sanity.queries';
 // Load environment variables from .env
 dotenv.config();
 
-const DEFAULT_SITE_URL = 'https://www.nischalnikit.xyz';
+const DEFAULT_SITE_URL = 'https://nischal.tech';
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');

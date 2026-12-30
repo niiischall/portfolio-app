@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal portfolio for [nischalnikit.xyz](https://www.nischalnikit.xyz). Built with React, Vite, and Tailwind. Content is managed in an embedded Sanity Studio at `/studio`.
+Personal portfolio for [nischal.tech](https://nischal.tech). Built with React, Vite, and Tailwind. Content is managed in an embedded Sanity Studio at `/studio`.
 
 ## Stack
 
@@ -33,7 +33,7 @@ Personal portfolio for [nischalnikit.xyz](https://www.nischalnikit.xyz). Built w
    VITE_API_TOKEN=your_sanity_api_token
    VITE_PUBLIC_POSTHOG_KEY=your_posthog_key
    VITE_PUBLIC_POSTHOG_HOST=https://us.i.posthog.com
-   VITE_SITE_URL=https://www.nischalnikit.xyz
+   VITE_SITE_URL=https://nischal.tech
    ```
 
    The Studio reads `VITE_PROJECT_ID` and `VITE_DATASET` from the same file. No separate Sanity Studio env vars are required.

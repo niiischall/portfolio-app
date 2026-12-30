@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /studio
 
-Sitemap: https://www.nischalnikit.xyz/sitemap.xml
+Sitemap: https://nischal.tech/sitemap.xml

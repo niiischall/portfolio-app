@@ -14,7 +14,7 @@ export const NOT_FOUND_META: RouteMeta = routesConfig.notFound;
 
 export const STUDIO_META: RouteMeta = {
   title: 'studio · Nischal Nikit',
-  description: 'Content management for nischalnikit.xyz.',
+  description: 'Content management for nischal.tech.',
 };
 
 export const getRouteMeta = (pathname: string): RouteMeta => {
