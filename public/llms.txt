@@ -6,24 +6,24 @@
 
 Nischal Nikit builds things that live on the web. This site is his corner of the internet: work history and technical writing.
 
-- Site: https://www.nischalnikit.xyz
-- Blog: https://blog.nischalnikit.xyz
+- Site: https://nischal.tech
+- Blog: https://blog.nischal.tech
 - GitHub: https://github.com/niiischall
 - LinkedIn: https://www.linkedin.com/in/niiischall
 
 ## Pages
 
-- [Home](https://www.nischalnikit.xyz/): Introduction and recent writing
-- [About](https://www.nischalnikit.xyz/about): Background and a timeline of roles
-- [Writing](https://www.nischalnikit.xyz/writing): Technical essays (links to full posts on the blog)
+- [Home](https://nischal.tech/): Introduction and recent writing
+- [About](https://nischal.tech/about): Background and a timeline of roles
+- [Writing](https://nischal.tech/writing): Technical essays (links to full posts on the blog)
 
 Contact: email and social links are in the footer of every page.
 
 ## Writing
 
-Full articles are published at https://blog.nischalnikit.xyz. The portfolio writing page highlights selected posts with summaries and links.
+Full articles are published at https://blog.nischal.tech. The portfolio writing page highlights selected posts with summaries and links.
 
 ## Optional
 
-- [Sitemap](https://www.nischalnikit.xyz/sitemap.xml)
-- [Robots](https://www.nischalnikit.xyz/robots.txt)
+- [Sitemap](https://nischal.tech/sitemap.xml)
+- [Robots](https://nischal.tech/robots.txt)

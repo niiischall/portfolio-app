@@ -14,7 +14,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const distDir = path.join(rootDir, 'dist');
 
-const SITE_URL = (process.env.VITE_SITE_URL || 'https://www.nischalnikit.xyz').replace(/\/$/, '');
+const SITE_URL = (process.env.VITE_SITE_URL || 'https://nischal.tech').replace(/\/$/, '');
 
 // Single source of truth, shared with src/config/route-meta.ts. This used to be
 // a hand-copied table, and drift between the two was invisible: a wrong title
